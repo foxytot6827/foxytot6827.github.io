@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#fff4e2">
+  <meta name="robots" content="noindex, nofollow, noarchive">
+  <title>Merry Christmas</title>
+  <link rel="icon" href="assets/heart.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="heart" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M12 22C8 19 1 14 1 7.6 1 1.4 9 .3 12 6 16-.2 23 1 23 7.6 23 13 16 19 12 22Z"/></symbol>
+    <symbol id="gift" viewBox="0 0 24 24"><path d="M4 11v10h16V11M2 7h20v4H2zM12 7v14M12 7C2 7 5 1 8 2c2 .4 3 3 4 5Zm0 0c10 0 7-6 4-5-2 .4-3 3-4 5Z"/></symbol>
+    <symbol id="mail" viewBox="0 0 24 24"><rect x="2" y="5" width="20" height="15" rx="2"/><path d="m3 6 9 7 9-7"/></symbol>
+    <symbol id="next" viewBox="0 0 24 24"><path d="M3 12h17m-7-7 7 7-7 7"/></symbol>
+    <symbol id="pause" viewBox="0 0 24 24"><path stroke-width="3.6" d="M8 6v12m8-12v12"/></symbol>
+    <symbol id="play" viewBox="0 0 24 24"><path d="m7 5 12 7-12 7Z" fill="currentColor"/></symbol>
+    <symbol id="close" viewBox="0 0 24 24"><path d="M5 5l14 14M5 19 19 5"/></symbol>
+    <symbol id="expand" viewBox="0 0 24 24"><path d="M4 10V4h6m4 0h6v6m0 4v6h-6m-4 0H4v-6"/></symbol>
+  </svg>
+  <div class="winter" aria-hidden="true">
+    <div class="village"></div>
+    <div class="bough left"></div><div class="bough right"></div>
+  </div>
+  <div id="snow" aria-hidden="true"></div>
+  <main>
+    <section id="welcome" class="page" aria-labelledby="title">
+      <div class="intro">
+        <div class="flourish" aria-hidden="true"><svg><use href="#heart"/></svg></div>
+        <h1 tabindex="-1" id="title">Merry Christmas</h1>
+        <div class="greeting" dir="auto" hidden></div>
+      </div>
+      <button class="surprise" type="button" aria-label="Open your gift">
+        <span class="stage" aria-hidden="true">
+          <span class="sparkles"></span>
+          <span class="present">
+            <span class="box"></span>
+            <span class="lid"></span>
+          </span>
+          <span class="envelope">
+            <span class="flap"></span><span class="insert"></span>
+            <span class="pocket"></span>
+            <span class="seal"><svg><use href="#heart"/></svg></span>
+          </span>
+          <img class="guardian syd" src="assets/Sydney.webp" alt=""><img class="guardian sup" src="assets/Suppo.webp" alt="">
+        </span>
+        <span class="action"><svg aria-hidden="true"><use href="#gift"/></svg><span>Open your gift</span></span>
+      </button>
+      <div class="sr" role="status" id="notice"></div>
+    </section>
+    <section id="letter" class="page" aria-label="Christmas letter" hidden>
+      <article class="stationery" tabindex="-1" aria-label="Letter">
+        <div class="flourish" aria-hidden="true"><svg><use href="#heart"/></svg></div>
+        <div id="words" dir="auto"></div>
+        <svg class="end-heart" aria-hidden="true"><use href="#heart"/></svg>
+      </article>
+      <button class="pull" aria-label="Pull the ribbon to unfold the village"><span><svg aria-hidden="true"><use href="#next"/></svg></span>Pull the ribbon</button>
+    </section>
+
+    <section id="world" class="page" aria-labelledby="map-title" hidden>
+      <div class="map-head">
+        <div class="year">✦ &nbsp; 2 0 2 6 &nbsp; ✦</div>
+        <h2 id="map-title" tabindex="-1">Our Little Christmas</h2>
+        <p>Follow the path. Tap a place to explore.</p>
+      </div>
+      <div class="valley">
+        <div class="tracks" aria-hidden="true"><div class="engine"><i></i><i></i><i></i></div></div>
+        <div class="tree" tabindex="-1" role="group" aria-label="Christmas tree">
+          <img src="assets/tree.webp" alt="Christmas tree">
+          <div class="starshine"></div>
+          <div class="decorations"></div>
+          <p id="tree-tip">Visit a place to hang an ornament</p>
+        </div>
+        <i class="firefly a"></i><i class="firefly b"></i>
+      </div>
+      <button class="action finale">Light the star <span aria-hidden="true">✦</span></button>
+    </section>
+    <section id="place" class="page" aria-labelledby="place-title" hidden>
+      <button class="return soft"><svg aria-hidden="true"><use href="#next"/></svg> Village</button>
+      <div class="theatre">
+        <div class="year">✦ &nbsp; 2 0 2 6 &nbsp; ✦</div>
+        <h2 id="place-title" tabindex="-1"></h2>
+        <p id="instruction"></p>
+        <div id="scene"></div>
+        <div id="choices"></div>
+        <button class="action play"></button>
+      </div>
+      <button class="another link">Next stop <svg aria-hidden="true"><use href="#next"/></svg></button>
+    </section>
+    <section id="ending" class="page" aria-labelledby="final-title" hidden>
+      <div class="hearts" aria-hidden="true"></div>
+      <div class="keepsake">
+        <div class="small-envelope"><svg><use href="#heart"/></svg></div>
+        <div class="tiny-gift"></div>
+        <button class="globe" aria-label="Shake the snow globe">
+          <span class="glass">
+            <span class="snowbank"></span>
+            <span class="miniatures"></span>
+            <span class="blizzard"></span>
+            <i class="light first"></i><i class="light second"></i><i class="burst"></i>
+          </span>
+          <span class="plinth"><b>2026</b></span>
+        </button>
+      </div>
+      <div class="goodnight">
+        <h2 id="final-title" tabindex="-1">Merry Christmas</h2>
+        <div id="closing" dir="auto"></div>
+        <button class="action" data-page="letter"><svg aria-hidden="true"><use href="#mail"/></svg>Reread the letter</button>
+        <button class="link" data-page="world">Explore again</button>
+      </div>
+    </section>
+  </main>
+  <nav class="dock" aria-label="Village shortcuts" hidden>
+    <button data-page="letter"><svg aria-hidden="true"><use href="#mail"/></svg>Letter</button>
+    <button class="to-tree"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 2 5 11h3l-5 7h18l-5-7h3ZM12 18v4"/></svg>Tree</button>
+    <button class="finale">Finale <span aria-hidden="true">✦</span></button>
+  </nav>
+  <div class="sr" id="status" role="status"></div>
+  <button type="button" class="round motion" hidden aria-label="Pause animations" title="Pause animations"><svg aria-hidden="true"><use href="#pause"/></svg></button>
+  <dialog aria-label="Photographs">
+    <div class="viewer-title"></div>
+    <button class="round close" aria-label="Close photo"><svg aria-hidden="true"><use href="#close"/></svg></button>
+    <div class="reveal"><img alt=""><button class="retry soft" hidden>Reload photo</button></div>
+    <div class="viewer-nav">
+      <button class="round back" aria-label="Previous photo"><svg aria-hidden="true"><use href="#next"/></svg></button>
+      <span id="count" role="status"></span>
+      <button class="round forward" aria-label="Next photo"><svg aria-hidden="true"><use href="#next"/></svg></button>
+    </div>
+  </dialog>
+  <noscript><p>Please enable JavaScript to open the present.</p></noscript>
+</body>
+</html>
